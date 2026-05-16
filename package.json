@@ -1,0 +1,41 @@
+{
+  "name": "code-nav-mcp",
+  "version": "0.1.0",
+  "description": "AI-native deterministic code navigation MCP server.",
+  "type": "module",
+  "bin": {
+    "code-nav-mcp": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "fixtures",
+    "scripts",
+    "README.md",
+    "INSTALL.md",
+    "USAGE.md",
+    "AGENTS.global.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/cli.ts",
+    "test": "vitest run",
+    "doctor": "node scripts/doctor.mjs",
+    "self-test": "node scripts/self-test.mjs"
+  },
+  "dependencies": {
+    "@ff-labs/fff-node": "latest",
+    "@modelcontextprotocol/sdk": "latest",
+    "execa": "latest",
+    "fast-glob": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "tsx": "latest",
+    "typescript": "latest",
+    "vitest": "latest"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

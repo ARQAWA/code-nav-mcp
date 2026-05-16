@@ -1,0 +1,3 @@
+[billing.recurring_invoice]
+enabled = true
+skip_after_cancellation = true
