@@ -11,9 +11,7 @@
     "fixtures",
     "scripts",
     "README.md",
-    "INSTALL.md",
-    "USAGE.md",
-    "AGENTS.global.md"
+    "INSTALL_AGENT_PROMPT.md"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
